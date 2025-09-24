@@ -34,7 +34,7 @@ Authentication: Firebase Auth (if used)
 
 # Project Architecture
 
-State Management: (e.g., Provider / Riverpod / BLoC – whichever you used)
+State Management: Provider
 
 Folder Structure:
 
