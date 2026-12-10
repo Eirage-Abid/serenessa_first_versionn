@@ -1,4 +1,3 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -15,43 +14,6 @@ class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
   final AuthService authService = AuthService();
-/*
-  void _loginWithEmail() async {
-    final email = emailController.text.trim();
-    final password = passwordController.text.trim();
-
-    final user = await authService.signInWithEmail(email, password);
-
-    if (user != null) {
-      try {
-        final uid = user.uid;
-        final doc = await FirebaseFirestore.instance.collection('users').doc(uid).get();
-        final data = doc.data();
-
-        if (data != null) {
-          final firstName = data['firstName'] ?? '';
-          final lastName = data['lastName'] ?? '';
-          final fullName = ('$firstName $lastName').trim();
-
-          Navigator.pushReplacement(
-            context,
-            MaterialPageRoute(
-              builder: (context) => HomeScreen(userName: fullName.isNotEmpty ? fullName : user.email ?? 'User'),
-            ),
-          );
-        } else {
-          _showError("No user data found.");
-        }
-      } catch (e) {
-        print('Firestore error: $e');
-        _showError("Failed to retrieve user data.");
-      }
-    } else {
-      _showError("Email or password is incorrect");
-    }
-  }
-*/
-
 
   void _loginWithEmail() async {
     final email = emailController.text.trim();
@@ -69,40 +31,6 @@ class _LoginScreenState extends State<LoginScreen> {
       _showError("Email or password is incorrect");
     }
   }
-
-  /*
-  void _loginWithGoogle() async {
-    final user = await authService.signInWithGoogle();
-
-    if (user != null) {
-      try {
-        final uid = user.uid;
-        final doc = await FirebaseFirestore.instance.collection('users').doc(uid).get();
-        final data = doc.data();
-
-        final firstName = data?['firstName'] ?? '';
-        final lastName = data?['lastName'] ?? '';
-        final fullName = ('$firstName $lastName').trim();
-
-        Navigator.pushReplacement(
-          context,
-          MaterialPageRoute(
-            builder: (context) => HomeScreen(userName: fullName.isNotEmpty ? fullName : user.displayName ?? user.email ?? 'User'),
-          ),
-        );
-      } catch (e) {
-        print('Google Firestore error: $e');
-        _showError("Failed to retrieve Google user data.");
-      }
-    } else {
-      _showError("Google Sign-In failed");
-    }
-  }*/
-
-
-
-
-
 
   void _loginWithGoogle() async {
     final user = await authService.signInWithGoogle();

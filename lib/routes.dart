@@ -5,9 +5,8 @@ import 'package:serenessa_first_version/Screens/login_screen.dart';
 import 'package:serenessa_first_version/Screens/signUp_screen.dart';
 import 'package:serenessa_first_version/onboarding/onboarding_screen.dart';
 import 'package:serenessa_first_version/presentation/quick_access_section.dart';
-import 'screens/splash_screen.dart';
-import 'screens/map_screen.dart';
-import 'screens/Home.dart';
+import 'package:serenessa_first_version/Screens/splash_screen.dart';
+import 'package:serenessa_first_version/Screens/Home.dart';
 import 'package:serenessa_first_version/Screens/google_map_screen.dart';
 
 

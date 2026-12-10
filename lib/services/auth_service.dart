@@ -4,17 +4,6 @@ import 'package:google_sign_in/google_sign_in.dart';
 class AuthService {
   final FirebaseAuth _auth = FirebaseAuth.instance;
 
-  /** Email and Password Sign In
-  Future<User?> signInWithEmail(String email, String password) async {
-    try {
-      final result = await _auth.signInWithEmailAndPassword(email: email, password: password);
-      return result.user;
-    } catch (e) {
-      print("Email Sign In Error: $e");
-      return null;
-    }
-  }**/
-
   Future<User?> signInWithEmail(String email, String password) async {
     try {
       UserCredential result = await _auth.signInWithEmailAndPassword(email: email, password: password);
@@ -24,7 +13,6 @@ class AuthService {
       return null;
     }
   }
-
 
   // Google Sign In
   Future<User?> signInWithGoogle() async {

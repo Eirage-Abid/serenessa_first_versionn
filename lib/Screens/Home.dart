@@ -4,7 +4,6 @@ import 'package:serenessa_first_version/Screens/edit_details_screen.dart';
 import 'package:serenessa_first_version/Screens/edit_profile_screen.dart';
 import 'package:serenessa_first_version/Screens/google_map_screen.dart';
 import 'package:serenessa_first_version/Screens/location_history_screen.dart';
-import 'package:serenessa_first_version/Screens/map_screen.dart';
 import 'package:serenessa_first_version/presentation/navigationbar.dart';
 import 'package:serenessa_first_version/Screens/SOS_screen.dart';
 import '../presentation/quick_access_section.dart';

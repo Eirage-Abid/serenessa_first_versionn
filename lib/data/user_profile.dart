@@ -1,4 +1,4 @@
-// lib/models/user_profile.dart
+// lib/data/user_profile.dart
 class UserProfile {
   final String? name;
   final String? email;
